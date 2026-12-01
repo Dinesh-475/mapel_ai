@@ -1,0 +1,23 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# SQLite database & runtime data
+data/maple.db
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/*.sqlite
+
+# Runtime logs & temporary files
+*.log
+npm-debug.log*
+logs/
+tmp/
+.DS_Store
+._*
+Thumbs.db
